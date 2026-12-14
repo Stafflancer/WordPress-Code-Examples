@@ -16,3 +16,10 @@ PASS horizontal scroll inside mobile code block; no page overflow
 PASS no browser JavaScript errors
 PASS clipboard failure provides manual-copy fallback
 Limitations: API doubles, fixture HTML and simulated clipboard. No actual WordPress integration or live clipboard permission test performed.
+
+0.1.2 contrast regression (local Chromium, simulated conflicting theme styles):
+PASS light 390px: six blocks, minimum contrast 6.70:1, ordinary content unchanged, no page overflow
+PASS light 1280px: six blocks, minimum contrast 6.70:1, ordinary content unchanged, no page overflow
+PASS dark 390px: six blocks, minimum contrast 6.70:1, ordinary content unchanged, no page overflow
+PASS dark 1280px: six blocks, minimum contrast 6.70:1, ordinary content unchanged, no page overflow
+All 17 existing isolated checks rerun successfully. Live theme verification is a separate check.

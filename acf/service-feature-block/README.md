@@ -29,4 +29,4 @@ php tests/loader-test.php 6.6
 
 **Test results:** 19 rendering checks and 3 dependency/version checks passed using WordPress and ACF test doubles. See [the full test report](TEST-RESULTS.txt) for the scope. These are isolated tests, not WordPress/ACF PRO integration tests. Before deployment, verify insertion, field loading, save/reload, repeated instances, classes/anchors, responsive images, accessibility and PHP debug output on your staging installation.
 
-Related reading: [ACF WordPress development guide](https://stafflancer.com/acf-wordpress-development-guide/). The dedicated ACF Blocks tutorial is awaiting publication.
+Related reading: [ACF WordPress development guide](https://stafflancer.com/acf-wordpress-development-guide/).

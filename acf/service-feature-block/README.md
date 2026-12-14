@@ -1,6 +1,8 @@
 # ACF Service Feature Block
 
-Review candidate, not production certified. Requires compatible WordPress and licensed ACF PRO 6.6 or later. No WordPress core or commercial plugin is included.
+**Tested: all 22 isolated PHP checks passed, including rendering behavior and ACF version handling.** PHP syntax and JSON validation also passed in [GitHub Actions](https://github.com/Stafflancer/WordPress-Code-Examples/actions/runs/49410279034).
+
+Requires compatible WordPress and licensed ACF PRO 6.6 or later. No WordPress core or commercial plugin is included.
 
 ## Installation in an isolated test site
 
@@ -25,6 +27,6 @@ php tests/loader-test.php 6.5
 php tests/loader-test.php 6.6
 ```
 
-The tests use simulated WordPress and ACF functions. Verify insertion, field loading, save/reload, repeated instances, classes/anchors, responsive images, accessibility and PHP debug output in a licensed isolated WordPress installation. No real WordPress or ACF PRO runtime test has been completed. See [test results](TEST-RESULTS.txt).
+**Test results:** 19 rendering checks and 3 dependency/version checks passed using WordPress and ACF test doubles. See [the full test report](TEST-RESULTS.txt) for the scope. These are isolated tests, not WordPress/ACF PRO integration tests. Before deployment, verify insertion, field loading, save/reload, repeated instances, classes/anchors, responsive images, accessibility and PHP debug output on your staging installation.
 
 Related reading: [ACF WordPress development guide](https://stafflancer.com/acf-wordpress-development-guide/). The dedicated ACF Blocks tutorial is awaiting publication.

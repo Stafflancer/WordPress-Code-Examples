@@ -20,8 +20,9 @@ if ($heading === '') {
     return;
 }
 
-// The editor supplies its own block wrapper.
+// ACF supplies the editor wrapper. Use WordPress wrapper attributes only on the frontend.
 $extra = ['class' => 'stafflancer-service-feature'];
+// Carry the editor's anchor into frontend markup when one is set.
 if (!$preview && is_string($block['anchor'] ?? null) && $block['anchor'] !== '') {
     $extra['id'] = $block['anchor'];
 }

@@ -1,0 +1,16 @@
+.sl-code-frame { margin-block: 1rem 1.5rem; max-width: 100%; min-width: 0; border: 1px solid #475569; border-radius: .65rem; overflow: hidden; color: #e2e8f0; background: #111827; }
+.sl-code-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; justify-content: space-between; background: #243247; color: #f1f5f9; padding: .65rem .85rem; font: 600 .82rem/1.5 system-ui,sans-serif; }
+.sl-code-toolbar .sl-code-copy { color: #f1f5f9; background: #334155; border: 1px solid #94a3b8; padding: .4rem .75rem; border-radius: .35rem; cursor: pointer; font: inherit; }
+.sl-code-toolbar .sl-code-copy:focus-visible, .sl-code-frame pre:focus-visible { outline: 2px solid #7dd3fc; outline-offset: -2px; }
+.sl-code-status { flex-basis: 100%; font-weight: 400; }
+.sl-code-status:empty { display: none; }
+.sl-code-frame pre.wp-block-code { box-sizing: border-box; max-width: 100%; overflow-x: auto; margin: 0; border: 0; border-radius: 0; padding: 1rem; color: #e2e8f0; background: #111827; white-space: pre; }
+.sl-code-frame pre code { display: block; min-width: max-content; color: inherit; background: transparent; padding: 0; font: .875rem/1.65 ui-monospace,SFMono-Regular,Consolas,monospace; white-space: pre; overflow-wrap: normal; word-break: normal; }
+.sl-code-frame .token.comment,.sl-code-frame .token.prolog,.sl-code-frame .token.doctype { color: #a4b4c8; }
+.sl-code-frame .token.punctuation,.sl-code-frame .token.operator { color: #cbd5e1; }
+.sl-code-frame .token.property,.sl-code-frame .token.tag,.sl-code-frame .token.constant,.sl-code-frame .token.symbol,.sl-code-frame .token.deleted { color: #fda4af; }
+.sl-code-frame .token.boolean,.sl-code-frame .token.number { color: #fdba74; }
+.sl-code-frame .token.selector,.sl-code-frame .token.attr-name,.sl-code-frame .token.string,.sl-code-frame .token.char,.sl-code-frame .token.builtin,.sl-code-frame .token.inserted { color: #bef264; }
+.sl-code-frame .token.keyword,.sl-code-frame .token.atrule,.sl-code-frame .token.attr-value { color: #93c5fd; }
+.sl-code-frame .token.function,.sl-code-frame .token.class-name { color: #f9a8d4; }
+.sl-code-frame .token.variable,.sl-code-frame .token.regex,.sl-code-frame .token.important { color: #fcd34d; }

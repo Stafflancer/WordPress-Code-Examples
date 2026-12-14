@@ -1,0 +1,43 @@
+name: Code presentation checks
+on:
+  push:
+    paths:
+      - 'plugins/stafflancer-code-presentation/**'
+      - '.github/workflows/code-presentation.yml'
+  pull_request:
+    paths:
+      - 'plugins/stafflancer-code-presentation/**'
+      - '.github/workflows/code-presentation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  code-presentation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: plugins/stafflancer-code-presentation
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check syntax and conditional WordPress asset loading
+        run: |
+          php -v
+          php -l stafflancer-code-presentation.php
+          php -l tests/enqueue-test.php
+          php tests/enqueue-test.php
+          node --check assets/prism-bundle.js
+          node --check assets/code.js
+      - name: Prepare browser fixture
+        run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+          if [ ! -x /usr/bin/chromium ]; then
+            executable="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+            sudo ln -s "$executable" /usr/bin/chromium
+          fi
+      - name: Verify highlighting, source preservation, scrolling and copy behavior
+        run: python tests/browser-test.py

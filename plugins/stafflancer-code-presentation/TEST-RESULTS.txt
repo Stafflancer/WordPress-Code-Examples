@@ -1,0 +1,18 @@
+PASS isolated enqueue scenario 1
+PASS isolated enqueue scenario 2
+PASS isolated enqueue scenario 3
+PASS isolated enqueue scenario 4
+PASS isolated enqueue scenario 5
+PASS isolated enqueue scenario 6
+PASS isolated enqueue scenario 7
+PASS isolated enqueue scenario 8
+PASS existing Prism global preserved
+PASS six marked blocks enhanced
+PASS unmarked block unchanged
+PASS five languages highlighted; all six original strings unchanged
+PASS escaped HTML displayed, not executed
+PASS mocked clipboard receives exact PHP text
+PASS horizontal scroll inside mobile code block; no page overflow
+PASS no browser JavaScript errors
+PASS clipboard failure provides manual-copy fallback
+Limitations: API doubles, fixture HTML and simulated clipboard. No actual WordPress integration or live clipboard permission test performed.

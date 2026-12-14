@@ -1,6 +1,6 @@
 # Stafflancer Code Presentation
 
-Version **0.1.1**. An optional WordPress plugin for highlighting explicitly marked native Code blocks and adding accessible copy controls. This source reflects the plugin version deployed on Stafflancer on 14 December 2026. Deployment smoke testing was limited to the pages and preview described below.
+Version **0.1.2**. An optional WordPress plugin for highlighting explicitly marked native Code blocks and adding accessible copy controls. The 0.1.1 baseline was deployed on Stafflancer on 14 December 2026; 0.1.2 is its scoped readability update. Deployment smoke testing was limited to the pages and preview described below.
 
 ## Features
 
@@ -44,8 +44,12 @@ The original browser fixture expects Chromium at `/usr/bin/chromium`. The reposi
 
 The 0.1.1 package passed 17 local checks on PHP 8.4.24 and Chromium, including marked-block detection, five-language highlighting, source preservation, no page overflow at a 390px fixture width and clipboard failure handling. On Stafflancer, the activated plugin displayed seven highlighted/plain-text code frames and copy buttons in the authenticated tutorial preview. The copy button reported success; actual system clipboard contents could not be independently read. The homepage and the unmarked ACF pillar loaded without the new assets. Live mobile viewport, console inspection and a comprehensive WordPress compatibility matrix remain unverified.
 
-The runtime PHP, CSS, JavaScript, vendor library, tests and original local test report are byte-identical to the reviewed v0.1.1 installation ZIP. This README is updated to reflect the deployment. Original ZIP SHA-256: `74dd697482fd3c0ac2931f7071310bcea8fb81808bef059c3f75333492d08fae`.
+The 0.1.1 baseline matched its reviewed installation ZIP. Version 0.1.2 changes the CSS palette, cache version and documentation, and adds a regression test; JavaScript and vendor library are unchanged. This README is updated to reflect the deployment. Original ZIP SHA-256: `74dd697482fd3c0ac2931f7071310bcea8fb81808bef059c3f75333492d08fae`.
 
 ## Licensing
 
 Stafflancer code: GPL-2.0-only. PrismJS 1.30.0: MIT, with its [original license notice](PRISM-LICENSE.txt). The bundled minified source is derived from the official [PrismJS v1.30.0 components](https://github.com/PrismJS/prism/tree/v1.30.0/components), wrapped in an isolated namespace with manual highlighting enabled. No commercial plugins, client code or credentials are included.
+
+## Readability update 0.1.2
+
+The approved light code panel remains light in either site color mode. Dark syntax colors are applied only inside enhanced, explicitly marked code frames. The toolbar, JavaScript behavior and conditional asset loading are unchanged. The CSS asset version is bumped for cache invalidation. Run `python tests/contrast-test.py` for four local contrast and isolation regression cases. Minimum observed contrast in the simulated theme fixture: 6.70:1. This is not a site-wide accessibility audit.

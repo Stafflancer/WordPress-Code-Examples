@@ -14,7 +14,7 @@ The related [ACF WordPress development guide](https://stafflancer.com/acf-wordpr
 
 | Plugin | Description | Verification |
 | --- | --- | --- |
-| [Stafflancer Code Presentation](plugins/stafflancer-code-presentation/) | Local syntax highlighting, language labels, scrollable code and accessible copy controls for marked WordPress Code blocks | v0.1.1; isolated checks and Stafflancer production preview smoke test |
+| [Stafflancer Code Presentation](plugins/stafflancer-code-presentation/) | Local syntax highlighting, language labels, scrollable code and accessible copy controls for marked WordPress Code blocks | v0.1.2; isolated checks and Stafflancer production preview smoke test |
 
 ## Testing and contributions
 

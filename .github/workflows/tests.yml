@@ -1,0 +1,22 @@
+name: Isolated PHP tests
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acf-service-feature:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run PHP syntax and isolated behavior checks
+        working-directory: acf/service-feature-block
+        run: |
+          php -v
+          find service-feature tests -name '*.php' -print0 | xargs -0 -n1 php -l
+          php tests/render-test.php
+          php tests/loader-test.php missing
+          php tests/loader-test.php 6.5
+          php tests/loader-test.php 6.6
+          php -r 'foreach (["service-feature/block.json","service-feature/acf-json/group_sl_service_feature.json"] as $f) {json_decode(file_get_contents($f), true, 512, JSON_THROW_ON_ERROR); echo "$f OK\n";}'

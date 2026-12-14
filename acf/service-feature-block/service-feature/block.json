@@ -1,0 +1,12 @@
+{
+  "apiVersion": 3,
+  "name": "stafflancer/service-feature",
+  "title": "Service Feature",
+  "category": "design",
+  "icon": "screenoptions",
+  "description": "A reusable service feature card.",
+  "textdomain": "stafflancer",
+  "supports": { "html": false, "anchor": true, "align": false, "customClassName": true },
+  "style": "file:./style.css",
+  "acf": { "blockVersion": 3, "renderTemplate": "render.php" }
+}

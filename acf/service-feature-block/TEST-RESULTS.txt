@@ -1,0 +1,6 @@
+PHP 8.4.24 (CLI) — isolated local verification
+PASS 19 rendering checks
+PASS dependency modes missing, 6.5, 6.6 (3 checks)
+PASS PHP syntax checks and JSON validation in the original local review package.
+No real WordPress or ACF PRO installation exercised.
+WordPress integration, actual editor screenshots and frontend acceptance remain pending.

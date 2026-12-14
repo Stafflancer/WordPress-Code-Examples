@@ -1,0 +1,21 @@
+.stafflancer-service-feature {
+    display: grid;
+    gap: 1rem;
+    overflow-wrap: anywhere;
+}
+
+.stafflancer-service-feature img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.stafflancer-service-feature__body {
+    display: grid;
+    gap: 0.75rem;
+    align-content: start;
+}
+
+.stafflancer-service-feature__body > * {
+    margin: 0;
+}

@@ -1,0 +1,13 @@
+{
+  "key": "group_sl_service_feature",
+  "title": "Service Feature",
+  "fields": [
+    {"key":"field_sl_sf_heading","label":"Heading","name":"heading","type":"text","required":1,"instructions":"Keep the heading concise."},
+    {"key":"field_sl_sf_description","label":"Description","name":"description","type":"textarea","rows":3,"new_lines":""},
+    {"key":"field_sl_sf_image","label":"Image","name":"image","type":"image","return_format":"id"},
+    {"key":"field_sl_sf_destination","label":"Destination","name":"destination","type":"link","return_format":"array"}
+  ],
+  "location": [[{"param":"block","operator":"==","value":"stafflancer/service-feature"}]],
+  "active": true,
+  "modified": 1797206400
+}

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Stafflancer Code Presentation
  * Description: Progressive syntax highlighting and accessible copy controls for marked tutorial code blocks.
- * Version: 0.1.1
+ * Version: 0.1.2
  * Requires PHP: 7.4
  * License: GPL-2.0-only
  */
@@ -32,7 +32,7 @@ add_action('wp_enqueue_scripts', function () {
         return;
     }
     $base = plugin_dir_url(__FILE__) . 'assets/';
-    wp_enqueue_style('sl-code-presentation', $base . 'code.css', [], '0.1.1');
+    wp_enqueue_style('sl-code-presentation', $base . 'code.css', [], '0.1.2');
     wp_enqueue_script('sl-code-prism', $base . 'prism-bundle.js', [], '1.30.0-slcp1', true);
     wp_enqueue_script('sl-code-presentation', $base . 'code.js', ['sl-code-prism'], '0.1.1', true);
 });

@@ -6,11 +6,16 @@
 .sl-code-status:empty { display: none; }
 .sl-code-frame pre.wp-block-code { box-sizing: border-box; max-width: 100%; overflow-x: auto; margin: 0; border: 0; border-radius: 0; padding: 1rem; color: #e2e8f0; background: #111827; white-space: pre; }
 .sl-code-frame pre code { display: block; min-width: max-content; color: inherit; background: transparent; padding: 0; font: .875rem/1.65 ui-monospace,SFMono-Regular,Consolas,monospace; white-space: pre; overflow-wrap: normal; word-break: normal; }
-.sl-code-frame .token.comment,.sl-code-frame .token.prolog,.sl-code-frame .token.doctype { color: #a4b4c8; }
-.sl-code-frame .token.punctuation,.sl-code-frame .token.operator { color: #cbd5e1; }
-.sl-code-frame .token.property,.sl-code-frame .token.tag,.sl-code-frame .token.constant,.sl-code-frame .token.symbol,.sl-code-frame .token.deleted { color: #fda4af; }
-.sl-code-frame .token.boolean,.sl-code-frame .token.number { color: #fdba74; }
-.sl-code-frame .token.selector,.sl-code-frame .token.attr-name,.sl-code-frame .token.string,.sl-code-frame .token.char,.sl-code-frame .token.builtin,.sl-code-frame .token.inserted { color: #bef264; }
-.sl-code-frame .token.keyword,.sl-code-frame .token.atrule,.sl-code-frame .token.attr-value { color: #93c5fd; }
-.sl-code-frame .token.function,.sl-code-frame .token.class-name { color: #f9a8d4; }
-.sl-code-frame .token.variable,.sl-code-frame .token.regex,.sl-code-frame .token.important { color: #fcd34d; }
+/* Keep the approved light code surface readable in either site color mode.
+   Scope overrides to enhanced native tutorial blocks, never ordinary code. */
+.sl-code-frame > pre.wp-block-code.sl-tutorial-code { background: #f6f8fa !important; color: #20242a !important; }
+.sl-code-frame > pre.wp-block-code.sl-tutorial-code > code { background: transparent !important; color: #20242a !important; }
+.sl-code-frame > pre.wp-block-code.sl-tutorial-code > code .token { background: transparent !important; color: #20242a !important; }
+.sl-code-frame > pre.wp-block-code.sl-tutorial-code > code :is(.token.comment,.token.prolog,.token.doctype,.token.cdata) { color: #495666 !important; }
+.sl-code-frame > pre.wp-block-code.sl-tutorial-code > code :is(.token.punctuation,.token.operator) { color: #394653 !important; }
+.sl-code-frame > pre.wp-block-code.sl-tutorial-code > code :is(.token.property,.token.tag,.token.constant,.token.symbol,.token.deleted) { color: #9b1749 !important; }
+.sl-code-frame > pre.wp-block-code.sl-tutorial-code > code :is(.token.boolean,.token.number) { color: #854000 !important; }
+.sl-code-frame > pre.wp-block-code.sl-tutorial-code > code :is(.token.selector,.token.attr-name,.token.string,.token.char,.token.builtin,.token.inserted) { color: #155b32 !important; }
+.sl-code-frame > pre.wp-block-code.sl-tutorial-code > code :is(.token.keyword,.token.atrule,.token.attr-value) { color: #174b9b !important; }
+.sl-code-frame > pre.wp-block-code.sl-tutorial-code > code :is(.token.function,.token.class-name) { color: #702083 !important; }
+.sl-code-frame > pre.wp-block-code.sl-tutorial-code > code :is(.token.variable,.token.regex,.token.important) { color: #785000 !important; }

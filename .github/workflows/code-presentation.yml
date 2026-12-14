@@ -40,4 +40,6 @@ jobs:
             sudo ln -s "$executable" /usr/bin/chromium
           fi
       - name: Verify highlighting, source preservation, scrolling and copy behavior
-        run: python tests/browser-test.py
+        run: |
+          python tests/browser-test.py
+          python tests/contrast-test.py
